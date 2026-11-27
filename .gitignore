@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+~$*.xlsx
+reports/*
+!reports/Sales_Report_Sample.xlsx
